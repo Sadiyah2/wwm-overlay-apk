@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0F0F12"
+    android:padding="20dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="WWM Overlay Translator"
+            android:textColor="#E5C07B"
+            android:textSize="22sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:layout_marginBottom="16dp"
+            android:text="Mixroute AI API Key နှင့် Vision Model ထည့်ပါ"
+            android:textColor="#A0A3AD"
+            android:textSize="13sp" />
+
+        <EditText
+            android:id="@+id/etApiKey"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#1A1C22"
+            android:hint="API Key (sk-...)"
+            android:inputType="textPassword"
+            android:padding="14dp"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#6E727D" />
+
+        <EditText
+            android:id="@+id/etBaseUrl"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:background="#1A1C22"
+            android:hint="Base URL (https://api.mixroute.ai/v1)"
+            android:inputType="textUri"
+            android:padding="14dp"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#6E727D" />
+
+        <EditText
+            android:id="@+id/etModel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:background="#1A1C22"
+            android:hint="Model (gpt-4o-mini / gemini-2.5-flash)"
+            android:inputType="text"
+            android:padding="14dp"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#6E727D" />
+
+        <Button
+            android:id="@+id/btnStartOverlay"
+            android:layout_width="match_parent"
+            android:layout_height="54dp"
+            android:layout_marginTop="20dp"
+            android:backgroundTint="#C99E4C"
+            android:text="Bubble ဖွင့်ပြီး ဂိမ်းစခရင် ဖမ်းမယ်"
+            android:textColor="#111111"
+            android:textStyle="bold" />
+    </LinearLayout>
+</ScrollView>
